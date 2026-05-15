@@ -1,0 +1,6 @@
+{
+  "name": "trader-skill",
+  "skills": [
+    "./skills/trader"
+  ]
+}
